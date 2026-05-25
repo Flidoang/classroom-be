@@ -32,6 +32,9 @@
     // "noFallthroughCasesInSwitch": true,
     // "noPropertyAccessFromIndexSignature": true,
 
+    // "allowImportingTsExtensions": true,
+    // "moduleResolution": "bundler",
+
     // Recommended Options
     "strict": true,
     "jsx": "react-jsx",
